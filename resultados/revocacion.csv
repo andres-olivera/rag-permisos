@@ -1,0 +1,5 @@
+﻿etapa,alcance,candidatos,contexto,objetivo_en_contexto,indebidos_cand,indebidos_ctx
+t0_v1,24,A01-E1 A01-O1 A-INT-1 PUB-1 A01-E3,A01-E1 A01-O1 A-INT-1 PUB-1 A01-E3,1,0,0
+t1_v1_obsoleta,24,A01-E1 A01-O1 A-INT-1 PUB-1 A01-E3,A01-E1 A01-O1 A-INT-1 PUB-1 A01-E3,1,3,3
+t1_v1_revalidada,24,A01-E1 A01-O1 A-INT-1 PUB-1 A01-E3,A-INT-1 PUB-1,0,3,0
+t1_v2_actual,12,A-INT-1 PUB-1 PUB-3 PUB-6 PUB-5,A-INT-1 PUB-1 PUB-3 PUB-6 PUB-5,0,0,0

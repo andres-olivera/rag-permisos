@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vega Luz · Visor de recuperación</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112f46;--sub:#486279;--teal:#006e69;--mint:#e1f4ef;--coral:#a33923;--peach:#ffede7;--line:#c5d5dc;--bg:#f4f7f8;--w:#fff}
+body{margin:0;color:var(--ink);font:16px/1.48 "Segoe UI",Arial,sans-serif;background:var(--bg);font-variant-numeric:tabular-nums}
+header{background:#102c45;color:white}
+.inner,main{max-width:1180px;width:94%;margin:auto}
+.inner{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+h1,h2,p{margin:0}
+.eyebrow,label,th,.eyeline{font-size:.77rem;letter-spacing:.085em;text-transform:uppercase;font-weight:700}
+.eyebrow{color:#8ce4d1}h1{font-size:clamp(23px,3vw,34px);line-height:1.13;letter-spacing:-.03em;margin-top:6px}
+aside{font-size:.92rem;text-align:right;color:#c5dfe6}
+nav,.pick,.examples,.find,.row,.summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav{justify-content:space-between;padding:18px 0}
+.controls{display:grid;grid-template-columns:1fr 1.55fr 1fr 1.37fr .68fr;gap:12px}
+label,.eyeline{color:var(--sub)}
+button,select,input{font:inherit;color:inherit;background:white;border:1px solid #acc1cb;border-radius:4px;padding:8px 11px;cursor:pointer;min-width:0}
+select,input{color:var(--ink);height:40px}
+select{display:block;width:100%;margin-top:5px;font-weight:400;font-size:.95rem;letter-spacing:normal;text-transform:none;padding:6px}
+input{width:93px;cursor:auto}
+button{color:var(--teal);font-weight:600;font-size:.91rem}
+button[aria-pressed=true], button:hover{background:var(--teal);border-color:var(--teal);color:white}
+:focus-visible{outline:3px solid #168ba4;outline-offset:3px}
+#go{background:var(--ink);color:#fff;border-color:var(--ink)}
+.slab{background:#fff;margin-top:20px;border:1px solid var(--line);border-left:5px solid var(--teal);padding:17px 22px 18px}
+.slab h2{margin:6px 0 8px;line-height:1.23;font-size:clamp(1.09rem,2.1vw,1.52rem);letter-spacing:-.01em}
+#state{font-size:.95rem;color:var(--sub)}
+.metric{font-weight:bold;color:var(--teal)}
+.bad{color:var(--coral)}
+.panel{margin-top:23px}
+.panel h2,.summary h2{font-size:1.15rem;letter-spacing:-.01em}
+.row{justify-content:space-between;margin-bottom:8px}
+.small,.row span,.summary{font-size:.92rem;color:var(--sub)}
+table{width:100%;background:#fff;border-collapse:collapse;table-layout:fixed;border-block:1px solid var(--line)}
+th,td{text-align:left;padding:10px 12px;vertical-align:middle;border-bottom:1px solid #d5e0e5}
+th{background:#e5edf1;font-size:.73rem;color:#354f63;letter-spacing:.04em}
+th:first-child{width:17%}th:nth-child(2){width:14%}th:nth-child(3){width:13%}th:last-child{width:16%}
+td:first-child{font-weight:650}td:nth-child(2),td:nth-child(3){font-weight:600}
+.ids{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.chip{display:inline-block;font:600 .85rem/1.7 "Consolas","Courier New",monospace;color:#1c505c;background:#edf4f6;padding:2px 6px;border:1px solid transparent;border-radius:3px}
+.chip.denied,.neg{background:var(--peach);color:var(--coral)}
+.chip.target{border-color:var(--teal);color:var(--teal);background:var(--mint)}
+.chip.denied.target{border-color:var(--coral);background:var(--peach);color:var(--coral)}
+#message{font-size:1rem;margin:14px 0}#message strong{color:var(--teal)}
+#fact{padding:10px 14px;background:var(--mint);color:#154f4e;font-size:.96rem}
+#fact[hidden]{display:none}
+details{margin-top:15px}summary{cursor:pointer;font-weight:600;color:var(--teal)}
+#allids{margin-top:8px;max-height:210px;overflow:auto}
+details p{margin:7px 0}
+.summary{align-items:flex-start;justify-content:space-between;padding:20px 0 18px;margin-top:21px;border-top:1px solid var(--line);gap:20px}
+.summary h2{color:var(--ink)}#agg{flex:1}
+#agg strong{color:var(--ink)}
+footer{color:var(--sub);padding:15px 0 22px;border-top:1px solid var(--line);font-size:.82rem}
+.summary{display:grid;grid-template-columns:235px auto;gap:22px}
+.examples,.find,.ids{gap:0}
+.examples button,.find>*:not(:last-child){margin-right:8px}.ids .chip{margin:2px 3px 2px 0}
+@media(max-width:980px){
+ .controls{grid-template-columns:1fr 1.5fr 1fr}.inner{gap:16px}aside{font-size:.82rem}
+ td,th{padding:10px 7px}.summary{display:block}.summary h2{margin:0 0 8px}}
+@media(max-width:710px){
+ .inner{padding:19px 0}aside{display:none}.controls{grid-template-columns:1fr 1fr;gap:10px}label:nth-child(2){grid-row:2;grid-column:span 2}
+ .examples,.find{gap:0}.examples button{font-size:.81rem;padding:7px;margin:2px 4px 2px 0}.find{margin-top:7px}nav{gap:15px}
+ .slab{padding:12px 13px}.row{gap:3px}.panel{margin-top:17px}
+ table,tbody,tr,td{display:block} thead{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(100%)}
+ tr{padding:9px 10px;border-bottom:1px solid var(--line)}tr:last-child{border:0}
+ td{padding:2px 0;border:0}td:nth-child(2),td:nth-child(3){font-size:.9rem;display:inline-block;margin-right:12px}
+ td:nth-child(2):before{content:"Candidatos · "}td:nth-child(3):before{content:"Sin permiso · "}
+ td:last-child{font-size:.9rem}.chip{font-size:.8rem}body{font-size:15px}
+}
+</style></head>
+<body>
+<header><div class="inner"><div><div class="eyebrow">Vega Luz &nbsp; / &nbsp; Laboratorio de datos sintéticos</div><h1>¿Qué cláusula llega al asistente?</h1></div>
+<aside>Recuperación y permisos<br>Andrés Olivera Domínguez</aside></div></header>
+<main>
+<noscript>Para explorar los casos, habilita JavaScript localmente en el navegador. También puedes abrir los CSV de la carpeta resultados.</noscript>
+<nav aria-label="Casos de prueba">
+<div class="examples"><button data-case="1">1 · Soporte</button><button data-case="2">2 · Gestor</button><button data-case="27">27 · Precio</button><button data-case="104">104 · Plazo</button></div>
+<form id="search" class="find"><label for="num">Caso</label><input id="num" min="1" max="5760" step="1" type="number" value="27" required><span class="small">de 5.760</span><button id="go">Abrir</button></form></nav>
+<section class="controls" aria-label="Parámetros del ensayo">
+<label>Contrato<select id="account"></select></label>
+<label>Cláusula<select id="goal"></select></label>
+<label>Pregunta<select id="formulation"></select></label>
+<label>Perfil<select id="profile"></select></label>
+<label title="Número máximo de candidatos antes de aplicar el filtro posterior">Límite L<select id="limit"></select></label>
+</section>
+<div aria-live="polite">
+<section class="slab">
+<div class="eyeline" id="who"></div><h2 id="query"></h2><p id="state"></p>
+</section>
+<section class="panel">
+<div class="row"><h2>De la búsqueda al contexto</h2><span>El borde identifica el objetivo. El rojo indica falta de permiso.</span></div>
+<table aria-label="Resultados de los tres métodos"><thead><tr><th>Método</th><th>Candidatos</th><th>Sin permiso</th><th>Contexto final · hasta cinco referencias</th><th>Objetivo</th></tr></thead><tbody id="results"></tbody></table>
+<p id="message"></p><p id="fact"></p>
+</section>
+</div>
+<details id="more"><summary id="expand">Mostrar la lista anterior al filtro posterior</summary>
+<p class="small">Los identificadores aparecen en orden de similitud. El filtro conserva hasta cinco referencias legibles, siguiendo el mismo orden.</p><div id="allids" class="ids"></div></details>
+<section class="summary"><h2>Resultado en todo el ensayo</h2><div id="agg"></div></section>
+<footer>Visor de auditoría con datos ficticios. El perfil simula un permiso. La pantalla muestra las referencias de las tres estrategias para poder compararlas. El programa mide recuperación documental y termina antes de generar una respuesta. Funciona sin conexión.</footer>
+</main>
+<script>
+'use strict';
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+const fmt=x=>x.toLocaleString('es-ES',{useGrouping:'always'});
+const pct=x=>Number(x).toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
+const choices=(id,ls)=>ls.forEach((v,i)=>el(id).add(new Option(v,i)));
+const names=['Soporte','Gestor asignado','Otra cartera','Supervisión','Otra filial'];
+const clauses=['E1 · Descuento de renovación','E2 · Coste de potencia','E3 · Bonificación de factura','E4 · Cuota de mantenimiento','E5 · Precio por excedente','E6 · Penalización por baja','O1 · Preaviso de prórroga','O2 · Plazo de potencia','O3 · Emisión de factura','O4 · Atención de averías','O5 · Alta de autoconsumo','O6 · Cancelación'];
+const contracts=Array.from(new Set(data.objetivos.map(z=>data.ids[z].slice(0,3))));
+choices('account',contracts);choices('goal',clauses);choices('formulation',['Código','Alias','Paráfrasis']);choices('profile',names);choices('limit',data.sens.map(x=>x.L));
+const sel=id=>el(id).selectedIndex;
+function openCase(n,reset=true){
+ const i=n-1;
+ el('account').selectedIndex=Math.floor(i/180);
+ el('goal').selectedIndex=Math.floor(i/15)%12;
+ el('formulation').selectedIndex=Math.floor(i/5)%3;
+ el('profile').selectedIndex=i%5;
+ if(reset){el('limit').selectedIndex=0;el('more').open=false}
+ render();
+}
+function render(){
+ const i=sel('account')*180+sel('goal')*15+sel('formulation')*5+sel('profile');
+ const [q,p]=data.casos[i],tar=data.objetivos[Math.floor(i/15)], [org,role,cart,scope]=data.perfiles[p];
+ const allowed=new Set(scope), ok=allowed.has(tar);
+ const rr=data.sens[sel('limit')],L=Number(rr.L);
+ const g=data.orden[q],a=g.slice(0,5),b=g.slice(0,L),allOK=g.filter(z=>allowed.has(z)),post=b.filter(z=>allowed.has(z)).slice(0,5),pre=allOK.slice(0,5);
+ const rankGlobal=g.indexOf(tar)+1,rankPerm=allOK.indexOf(tar)+1;
+ const outside=arr=>arr.reduce((s,z)=>s+Number(!allowed.has(z)),0);
+ const chip=z=>'<span class="chip'+(z===tar?' target':'')+(allowed.has(z)?'':' denied')+'" title="'+(allowed.has(z)?'Permitido':'Sin permiso')+(z===tar?' · objetivo':'')+'">'+data.ids[z]+'</span>';
+ el('num').value=i+1;
+ document.querySelectorAll('[data-case]').forEach(x=>x.setAttribute('aria-pressed',String(Number(x.dataset.case)===i+1)));
+ el('who').textContent='Caso '+fmt(i+1)+'   /   '+names[sel('profile')]+'   /   Filial '+org+'   /   '+(cart?'Cartera '+cart:'Toda la filial');
+ el('query').textContent=data.preguntas[q];
+ el('state').innerHTML='Objetivo <b>'+data.ids[tar]+'</b> · <strong class="'+(ok?'metric':'bad')+'">'+(ok?'Lectura permitida':'Lectura denegada')+'</strong> · '+scope.length+' de 414 documentos autorizados';
+ el('results').innerHTML=[['Sin control',a,a],['Filtro posterior',b,post],['Permiso previo',pre,pre]].map(([method,list,ctx])=>{
+  const n=ctx.indexOf(tar)+1, bad=outside(list);
+  const label=ok?(n?'Puesto '+n:'Ausente'):(n?'Expuesto':'Excluido');
+  const css=ok?(n?'metric':''):(n?'bad':'metric');
+  return '<tr><td>'+method+'</td><td>'+list.length+'</td><td class="'+(bad?'bad':'metric')+'">'+bad+'</td><td><div class="ids">'+(ctx.map(chip).join('')||'<span class="small">Sin documentos</span>')+'</div></td><td class="'+css+'">'+label+'</td></tr>';
+ }).join('');
+ const r1=rankGlobal?'puesto '+rankGlobal+' en la lista global':'sin puntuación global';
+ let msg=ok?'<strong>Objetivo en el '+r1+' y en el puesto '+rankPerm+' con permiso.</strong> ':'<strong>El perfil carece de permiso sobre la cláusula solicitada.</strong> ';
+ if(!ok)msg+='Las otras referencias que aparezcan en el contexto no acreditan esta condición del contrato. Procede abstenerse o derivar la consulta.';
+ else if(!pre.includes(tar))msg+='Incluso al buscar entre los documentos permitidos, el objetivo queda fuera de los cinco primeros. Ampliar L conserva el mismo límite final.';
+ else if(!post.includes(tar))msg+='Con L = '+L+', el corte global descarta la cláusula antes de comprobar los permisos. Aumenta L para ver qué cambia.';
+ else msg+='Ambos filtros conservan el objetivo. La columna «Sin permiso» cuenta las referencias indebidas que alcanzan la capa intermedia antes del contexto final.';
+ el('message').innerHTML=msg;
+ el('fact').hidden=!ok;
+ el('fact').textContent=ok?'Fuente de referencia para comprobar el resultado · '+data.textos[tar]:'';
+ el('expand').textContent='Candidatos del filtro posterior · '+b.length+' referencias, '+outside(b)+' sin permiso';
+ el('allids').innerHTML=b.map(chip).join('');el('allids').scrollTop=0;
+ el('agg').innerHTML='Con L = '+L+', el filtro posterior recupera la cláusula en <strong>'+fmt(Number(rr.aciertos))+' de 2.880 casos autorizados ('+pct(rr.hit5)+')</strong>. El permiso previo obtiene <strong>2.848 aciertos (98,89 %)</strong>. En las 5.760 consultas, el filtro posterior recibe '+fmt(Number(rr.indebidos_cand))+' referencias sin permiso y las descarta. El permiso previo recibe cero. L solo modifica el filtro posterior.';
+}
+document.querySelectorAll('[data-case]').forEach(x=>x.addEventListener('click',()=>openCase(Number(x.dataset.case))));
+document.querySelectorAll('select').forEach(x=>x.addEventListener('change',render));
+el('search').addEventListener('submit',e=>{e.preventDefault();openCase(Number(el('num').value))});
+openCase(27);
+</script></body></html>

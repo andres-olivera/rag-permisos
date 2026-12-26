@@ -1,0 +1,415 @@
+﻿id,empresa,contrato,clase,tema,texto,vigente
+B01-E5,B,B01,economica,autoconsumo,Contrato B01. Centro Olmo. Autoconsumo. Precio por excedente de energía: 13 céntimos por kWh.,True
+D08-E4,D,D08,economica,mantenimiento,Contrato D08. Centro Faro. Mantenimiento. Cuota del servicio de mantenimiento: 27 euros al mes.,True
+D01-E4,D,D01,economica,mantenimiento,Contrato D01. Centro Olmo. Mantenimiento. Cuota del servicio de mantenimiento: 24 euros al mes.,True
+D06-E3,D,D06,economica,facturación,Contrato D06. Centro Pinar. Facturación. Bonificación de la factura: 8 euros por periodo.,True
+C08-O6,C,C08,operativa,baja,Contrato C08. Centro Faro. Baja. Procedimiento de cancelación: solicitud escrita con 2 días de margen.,True
+D03-O1,D,D03,operativa,renovación,Contrato D03. Centro Sur. Renovación. Preaviso de prórroga: 13 días antes del vencimiento.,True
+C01-O3,C,C01,operativa,facturación,Contrato C01. Centro Olmo. Facturación. Fecha de emisión de la factura: día 16 de cada mes.,True
+D-INT-4,D,*,interna,mantenimiento,Protocolo de mantenimiento. Revisar tiempo de respuesta ante averías y confirmar cuota del servicio de mantenimiento con el gestor. Unidad D.,True
+B06-O3,B,B06,operativa,facturación,Contrato B06. Centro Pinar. Facturación. Fecha de emisión de la factura: día 22 de cada mes.,True
+D07-E2,D,D07,economica,potencia,Contrato D07. Centro Norte. Potencia. Coste del ajuste de potencia: 32 euros.,True
+A03-E4,A,A03,economica,mantenimiento,Contrato A03. Centro Sur. Mantenimiento. Cuota del servicio de mantenimiento: 21 euros al mes.,True
+A02-O5,A,A02,operativa,autoconsumo,Contrato A02. Centro Vega. Autoconsumo. Trámite de alta de autoconsumo: formulario FV11 y validación técnica.,True
+D06-E5,D,D06,economica,autoconsumo,Contrato D06. Centro Pinar. Autoconsumo. Precio por excedente de energía: 10 céntimos por kWh.,True
+A05-E4,A,A05,economica,mantenimiento,Contrato A05. Centro Lago. Mantenimiento. Cuota del servicio de mantenimiento: 63 euros al mes.,True
+A02-O1,A,A02,operativa,renovación,Contrato A02. Centro Vega. Renovación. Preaviso de prórroga: 15 días antes del vencimiento.,True
+D04-O6,D,D04,operativa,baja,Contrato D04. Centro Mina. Baja. Procedimiento de cancelación: solicitud escrita con 3 días de margen.,True
+C05-O2,C,C05,operativa,potencia,Contrato C05. Centro Lago. Potencia. Plazo para el cambio de potencia: 9 días hábiles.,True
+D06-O4,D,D06,operativa,mantenimiento,Contrato D06. Centro Pinar. Mantenimiento. Tiempo de respuesta ante averías: 19 horas.,True
+C01-E4,C,C01,economica,mantenimiento,Contrato C01. Centro Olmo. Mantenimiento. Cuota del servicio de mantenimiento: 9 euros al mes.,True
+B03-E4,B,B03,economica,mantenimiento,Contrato B03. Centro Sur. Mantenimiento. Cuota del servicio de mantenimiento: 36 euros al mes.,True
+C02-E4,C,C02,economica,mantenimiento,Contrato C02. Centro Vega. Mantenimiento. Cuota del servicio de mantenimiento: 30 euros al mes.,True
+A01-O5,A,A01,operativa,autoconsumo,Contrato A01. Centro Olmo. Autoconsumo. Trámite de alta de autoconsumo: formulario FV4 y validación técnica.,True
+D03-E6,D,D03,economica,baja,Contrato D03. Centro Sur. Baja. Penalización por baja anticipada: 220 euros.,True
+A08-E5,A,A08,economica,autoconsumo,Contrato A08. Centro Faro. Autoconsumo. Precio por excedente de energía: 9 céntimos por kWh.,True
+D01-E6,D,D01,economica,baja,Contrato D01. Centro Olmo. Baja. Penalización por baja anticipada: 66 euros.,True
+D07-O3,D,D07,operativa,facturación,Contrato D07. Centro Norte. Facturación. Fecha de emisión de la factura: día 15 de cada mes.,True
+B-INT-3,B,*,interna,facturación,Protocolo de facturación. Revisar fecha de emisión de la factura y confirmar bonificación de la factura con el gestor. Unidad B.,True
+D02-O3,D,D02,operativa,facturación,Contrato D02. Centro Vega. Facturación. Fecha de emisión de la factura: día 4 de cada mes.,True
+B04-O5,B,B04,operativa,autoconsumo,Contrato B04. Centro Mina. Autoconsumo. Trámite de alta de autoconsumo: formulario FV6 y validación técnica.,True
+B-INT-6,B,*,interna,baja,Protocolo de baja. Revisar procedimiento de cancelación y confirmar penalización por baja anticipada con el gestor. Unidad B.,True
+D06-O6,D,D06,operativa,baja,Contrato D06. Centro Pinar. Baja. Procedimiento de cancelación: solicitud escrita con 17 días de margen.,True
+B04-O1,B,B04,operativa,renovación,Contrato B04. Centro Mina. Renovación. Preaviso de prórroga: 10 días antes del vencimiento.,True
+D08-E1,D,D08,economica,renovación,Contrato D08. Centro Faro. Renovación. Descuento de renovación: 24 %.,True
+C01-O4,C,C01,operativa,mantenimiento,Contrato C01. Centro Olmo. Mantenimiento. Tiempo de respuesta ante averías: 3 horas.,True
+A02-E6,A,A02,economica,baja,Contrato A02. Centro Vega. Baja. Penalización por baja anticipada: 242 euros.,True
+D07-O2,D,D07,operativa,potencia,Contrato D07. Centro Norte. Potencia. Plazo para el cambio de potencia: 4 días hábiles.,True
+D08-O2,D,D08,operativa,potencia,Contrato D08. Centro Faro. Potencia. Plazo para el cambio de potencia: 11 días hábiles.,True
+B01-E2,B,B01,economica,potencia,Contrato B01. Centro Olmo. Potencia. Coste del ajuste de potencia: 192 euros.,True
+D02-E3,D,D02,economica,facturación,Contrato D02. Centro Vega. Facturación. Bonificación de la factura: 4 euros por periodo.,True
+A03-O3,A,A03,operativa,facturación,Contrato A03. Centro Sur. Facturación. Fecha de emisión de la factura: día 20 de cada mes.,True
+D06-O5,D,D06,operativa,autoconsumo,Contrato D06. Centro Pinar. Autoconsumo. Trámite de alta de autoconsumo: formulario FV6 y validación técnica.,True
+C-INT-1,C,*,interna,renovación,Protocolo de renovación. Revisar preaviso de prórroga y confirmar descuento de renovación con el gestor. Unidad C.,True
+D05-O6,D,D05,operativa,baja,Contrato D05. Centro Lago. Baja. Procedimiento de cancelación: solicitud escrita con 10 días de margen.,True
+D04-E4,D,D04,economica,mantenimiento,Contrato D04. Centro Mina. Mantenimiento. Cuota del servicio de mantenimiento: 15 euros al mes.,True
+A02-E1,A,A02,economica,renovación,Contrato A02. Centro Vega. Renovación. Descuento de renovación: 15 %.,True
+D06-E6,D,D06,economica,baja,Contrato D06. Centro Pinar. Baja. Penalización por baja anticipada: 187 euros.,True
+B01-O6,B,B01,operativa,baja,Contrato B01. Centro Olmo. Baja. Procedimiento de cancelación: solicitud escrita con 20 días de margen.,True
+B02-E6,B,B02,economica,baja,Contrato B02. Centro Vega. Baja. Penalización por baja anticipada: 33 euros.,True
+D04-E3,D,D04,economica,facturación,Contrato D04. Centro Mina. Facturación. Bonificación de la factura: 18 euros por periodo.,True
+B03-O6,B,B03,operativa,baja,Contrato B03. Centro Sur. Baja. Procedimiento de cancelación: solicitud escrita con 10 días de margen.,True
+B05-O5,B,B05,operativa,autoconsumo,Contrato B05. Centro Lago. Autoconsumo. Trámite de alta de autoconsumo: formulario FV13 y validación técnica.,True
+C08-O2,C,C08,operativa,potencia,Contrato C08. Centro Faro. Potencia. Plazo para el cambio de potencia: 6 días hábiles.,True
+A08-O3,A,A08,operativa,facturación,Contrato A08. Centro Faro. Facturación. Fecha de emisión de la factura: día 7 de cada mes.,True
+D07-E5,D,D07,economica,autoconsumo,Contrato D07. Centro Norte. Autoconsumo. Precio por excedente de energía: 17 céntimos por kWh.,True
+C03-E4,C,C03,economica,mantenimiento,Contrato C03. Centro Sur. Mantenimiento. Cuota del servicio de mantenimiento: 51 euros al mes.,True
+B02-O1,B,B02,operativa,renovación,Contrato B02. Centro Vega. Renovación. Preaviso de prórroga: 20 días antes del vencimiento.,True
+B04-E1,B,B04,economica,renovación,Contrato B04. Centro Mina. Renovación. Descuento de renovación: 10 %.,True
+B05-O2,B,B05,operativa,potencia,Contrato B05. Centro Lago. Potencia. Plazo para el cambio de potencia: 4 días hábiles.,True
+C08-O1,C,C08,operativa,renovación,Contrato C08. Centro Faro. Renovación. Preaviso de prórroga: 19 días antes del vencimiento.,True
+A04-O3,A,A04,operativa,facturación,Contrato A04. Centro Mina. Facturación. Fecha de emisión de la factura: día 3 de cada mes.,True
+A04-O2,A,A04,operativa,potencia,Contrato A04. Centro Mina. Potencia. Plazo para el cambio de potencia: 16 días hábiles.,True
+C02-O3,C,C02,operativa,facturación,Contrato C02. Centro Vega. Facturación. Fecha de emisión de la factura: día 23 de cada mes.,True
+A08-E3,A,A08,economica,facturación,Contrato A08. Centro Faro. Facturación. Bonificación de la factura: 7 euros por periodo.,True
+B08-E1,B,B08,economica,renovación,Contrato B08. Centro Faro. Renovación. Descuento de renovación: 14 %.,True
+C05-E3,C,C05,economica,facturación,Contrato C05. Centro Lago. Facturación. Bonificación de la factura: 20 euros por periodo.,True
+C04-E5,C,C04,economica,autoconsumo,Contrato C04. Centro Mina. Autoconsumo. Precio por excedente de energía: 15 céntimos por kWh.,True
+D03-E2,D,D03,economica,potencia,Contrato D03. Centro Sur. Potencia. Coste del ajuste de potencia: 192 euros.,True
+C03-O2,C,C03,operativa,potencia,Contrato C03. Centro Sur. Potencia. Plazo para el cambio de potencia: 19 días hábiles.,True
+D01-E1,D,D01,economica,renovación,Contrato D01. Centro Olmo. Renovación. Descuento de renovación: 23 %.,True
+PUB-1,*,*,publica,renovación,Guía de renovación. Conceptos de preaviso de prórroga y descuento de renovación. Consulte las condiciones de su contrato.,True
+C02-E6,C,C02,economica,baja,Contrato C02. Centro Vega. Baja. Penalización por baja anticipada: 88 euros.,True
+A05-E3,A,A05,economica,facturación,Contrato A05. Centro Lago. Facturación. Bonificación de la factura: 10 euros por periodo.,True
+C03-O1,C,C03,operativa,renovación,Contrato C03. Centro Sur. Renovación. Preaviso de prórroga: 8 días antes del vencimiento.,True
+A04-E4,A,A04,economica,mantenimiento,Contrato A04. Centro Mina. Mantenimiento. Cuota del servicio de mantenimiento: 42 euros al mes.,True
+C02-E1,C,C02,economica,renovación,Contrato C02. Centro Vega. Renovación. Descuento de renovación: 1 %.,True
+B06-E1,B,B06,economica,renovación,Contrato B06. Centro Pinar. Renovación. Descuento de renovación: 24 %.,True
+D03-E4,D,D03,economica,mantenimiento,Contrato D03. Centro Sur. Mantenimiento. Cuota del servicio de mantenimiento: 66 euros al mes.,True
+C01-O1,C,C01,operativa,renovación,Contrato C01. Centro Olmo. Renovación. Preaviso de prórroga: 18 días antes del vencimiento.,True
+A06-O5,A,A06,operativa,autoconsumo,Contrato A06. Centro Pinar. Autoconsumo. Trámite de alta de autoconsumo: formulario FV15 y validación técnica.,True
+B01-O4,B,B01,operativa,mantenimiento,Contrato B01. Centro Olmo. Mantenimiento. Tiempo de respuesta ante averías: 22 horas.,True
+C05-O5,C,C05,operativa,autoconsumo,Contrato C05. Centro Lago. Autoconsumo. Trámite de alta de autoconsumo: formulario FV18 y validación técnica.,True
+C03-E1,C,C03,economica,renovación,Contrato C03. Centro Sur. Renovación. Descuento de renovación: 8 %.,True
+A01-E2,A,A01,economica,potencia,Contrato A01. Centro Olmo. Potencia. Coste del ajuste de potencia: 152 euros.,True
+C-INT-6,C,*,interna,baja,Protocolo de baja. Revisar procedimiento de cancelación y confirmar penalización por baja anticipada con el gestor. Unidad C.,True
+B02-E1,B,B02,economica,renovación,Contrato B02. Centro Vega. Renovación. Descuento de renovación: 20 %.,True
+D01-E2,D,D01,economica,potencia,Contrato D01. Centro Olmo. Potencia. Coste del ajuste de potencia: 80 euros.,True
+A05-O4,A,A05,operativa,mantenimiento,Contrato A05. Centro Lago. Mantenimiento. Tiempo de respuesta ante averías: 21 horas.,True
+B04-E3,B,B04,economica,facturación,Contrato B04. Centro Mina. Facturación. Bonificación de la factura: 8 euros por periodo.,True
+D08-O5,D,D08,operativa,autoconsumo,Contrato D08. Centro Faro. Autoconsumo. Trámite de alta de autoconsumo: formulario FV20 y validación técnica.,True
+C06-O3,C,C06,operativa,facturación,Contrato C06. Centro Pinar. Facturación. Fecha de emisión de la factura: día 3 de cada mes.,True
+B05-O3,B,B05,operativa,facturación,Contrato B05. Centro Lago. Facturación. Fecha de emisión de la factura: día 15 de cada mes.,True
+A05-E2,A,A05,economica,potencia,Contrato A05. Centro Lago. Potencia. Coste del ajuste de potencia: 184 euros.,True
+C07-O5,C,C07,operativa,autoconsumo,Contrato C07. Centro Norte. Autoconsumo. Trámite de alta de autoconsumo: formulario FV8 y validación técnica.,True
+B02-O2,B,B02,operativa,potencia,Contrato B02. Centro Vega. Potencia. Plazo para el cambio de potencia: 7 días hábiles.,True
+C07-O6,C,C07,operativa,baja,Contrato C07. Centro Norte. Baja. Procedimiento de cancelación: solicitud escrita con 19 días de margen.,True
+A06-E4,A,A06,economica,mantenimiento,Contrato A06. Centro Pinar. Mantenimiento. Cuota del servicio de mantenimiento: 12 euros al mes.,True
+C07-E6,C,C07,economica,baja,Contrato C07. Centro Norte. Baja. Penalización por baja anticipada: 209 euros.,True
+A01-E4,A,A01,economica,mantenimiento,Contrato A01. Centro Olmo. Mantenimiento. Cuota del servicio de mantenimiento: 51 euros al mes.,True
+B08-E4,B,B08,economica,mantenimiento,Contrato B08. Centro Faro. Mantenimiento. Cuota del servicio de mantenimiento: 69 euros al mes.,True
+A04-O4,A,A04,operativa,mantenimiento,Contrato A04. Centro Mina. Mantenimiento. Tiempo de respuesta ante averías: 14 horas.,True
+D-INT-5,D,*,interna,autoconsumo,Protocolo de autoconsumo. Revisar trámite de alta de autoconsumo y confirmar precio por excedente de energía con el gestor. Unidad D.,True
+D07-O6,D,D07,operativa,baja,Contrato D07. Centro Norte. Baja. Procedimiento de cancelación: solicitud escrita con 24 días de margen.,True
+A-INT-5,A,*,interna,autoconsumo,Protocolo de autoconsumo. Revisar trámite de alta de autoconsumo y confirmar precio por excedente de energía con el gestor. Unidad A.,True
+A07-O3,A,A07,operativa,facturación,Contrato A07. Centro Norte. Facturación. Fecha de emisión de la factura: día 24 de cada mes.,True
+D03-O4,D,D03,operativa,mantenimiento,Contrato D03. Centro Sur. Mantenimiento. Tiempo de respuesta ante averías: 22 horas.,True
+B08-O6,B,B08,operativa,baja,Contrato B08. Centro Faro. Baja. Procedimiento de cancelación: solicitud escrita con 21 días de margen.,True
+D07-O1,D,D07,operativa,renovación,Contrato D07. Centro Norte. Renovación. Preaviso de prórroga: 17 días antes del vencimiento.,True
+D-INT-3,D,*,interna,facturación,Protocolo de facturación. Revisar fecha de emisión de la factura y confirmar bonificación de la factura con el gestor. Unidad D.,True
+C02-E3,C,C02,economica,facturación,Contrato C02. Centro Vega. Facturación. Bonificación de la factura: 23 euros por periodo.,True
+B06-E4,B,B06,economica,mantenimiento,Contrato B06. Centro Pinar. Mantenimiento. Cuota del servicio de mantenimiento: 27 euros al mes.,True
+D05-E5,D,D05,economica,autoconsumo,Contrato D05. Centro Lago. Autoconsumo. Precio por excedente de energía: 27 céntimos por kWh.,True
+C-INT-2,C,*,interna,potencia,Protocolo de potencia. Revisar plazo para el cambio de potencia y confirmar coste del ajuste de potencia con el gestor. Unidad C.,True
+C01-E2,C,C01,economica,potencia,Contrato C01. Centro Olmo. Potencia. Coste del ajuste de potencia: 40 euros.,True
+A08-O4,A,A08,operativa,mantenimiento,Contrato A08. Centro Faro. Mantenimiento. Tiempo de respuesta ante averías: 18 horas.,True
+B06-O2,B,B06,operativa,potencia,Contrato B06. Centro Pinar. Potencia. Plazo para el cambio de potencia: 11 días hábiles.,True
+B02-E3,B,B02,economica,facturación,Contrato B02. Centro Vega. Facturación. Bonificación de la factura: 18 euros por periodo.,True
+C03-O4,C,C03,operativa,mantenimiento,Contrato C03. Centro Sur. Mantenimiento. Tiempo de respuesta ante averías: 17 horas.,True
+B06-O6,B,B06,operativa,baja,Contrato B06. Centro Pinar. Baja. Procedimiento de cancelación: solicitud escrita con 7 días de margen.,True
+A06-E5,A,A06,economica,autoconsumo,Contrato A06. Centro Pinar. Autoconsumo. Precio por excedente de energía: 19 céntimos por kWh.,True
+B03-E5,B,B03,economica,autoconsumo,Contrato B03. Centro Sur. Autoconsumo. Precio por excedente de energía: 27 céntimos por kWh.,True
+D08-O3,D,D08,operativa,facturación,Contrato D08. Centro Faro. Facturación. Fecha de emisión de la factura: día 22 de cada mes.,True
+C02-O6,C,C02,operativa,baja,Contrato C02. Centro Vega. Baja. Procedimiento de cancelación: solicitud escrita con 8 días de margen.,True
+B05-E3,B,B05,economica,facturación,Contrato B05. Centro Lago. Facturación. Bonificación de la factura: 15 euros por periodo.,True
+B07-O3,B,B07,operativa,facturación,Contrato B07. Centro Norte. Facturación. Fecha de emisión de la factura: día 5 de cada mes.,True
+A03-O4,A,A03,operativa,mantenimiento,Contrato A03. Centro Sur. Mantenimiento. Tiempo de respuesta ante averías: 7 horas.,True
+C-INT-5,C,*,interna,autoconsumo,Protocolo de autoconsumo. Revisar trámite de alta de autoconsumo y confirmar precio por excedente de energía con el gestor. Unidad C.,True
+A-INT-2,A,*,interna,potencia,Protocolo de potencia. Revisar plazo para el cambio de potencia y confirmar coste del ajuste de potencia con el gestor. Unidad A.,True
+A01-O4,A,A01,operativa,mantenimiento,Contrato A01. Centro Olmo. Mantenimiento. Tiempo de respuesta ante averías: 17 horas.,True
+C03-E3,C,C03,economica,facturación,Contrato C03. Centro Sur. Facturación. Bonificación de la factura: 6 euros por periodo.,True
+B05-E2,B,B05,economica,potencia,Contrato B05. Centro Lago. Potencia. Coste del ajuste de potencia: 32 euros.,True
+A03-E2,A,A03,economica,potencia,Contrato A03. Centro Sur. Potencia. Coste del ajuste de potencia: 72 euros.,True
+A07-E5,A,A07,economica,autoconsumo,Contrato A07. Centro Norte. Autoconsumo. Precio por excedente de energía: 26 céntimos por kWh.,True
+C07-E4,C,C07,economica,mantenimiento,Contrato C07. Centro Norte. Mantenimiento. Cuota del servicio de mantenimiento: 63 euros al mes.,True
+C08-E2,C,C08,economica,potencia,Contrato C08. Centro Faro. Potencia. Coste del ajuste de potencia: 48 euros.,True
+C03-E2,C,C03,economica,potencia,Contrato C03. Centro Sur. Potencia. Coste del ajuste de potencia: 152 euros.,True
+B07-E3,B,B07,economica,facturación,Contrato B07. Centro Norte. Facturación. Bonificación de la factura: 5 euros por periodo.,True
+B03-O4,B,B03,operativa,mantenimiento,Contrato B03. Centro Sur. Mantenimiento. Tiempo de respuesta ante averías: 12 horas.,True
+D08-E3,D,D08,economica,facturación,Contrato D08. Centro Faro. Facturación. Bonificación de la factura: 22 euros por periodo.,True
+B08-E6,B,B08,economica,baja,Contrato B08. Centro Faro. Baja. Penalización por baja anticipada: 231 euros.,True
+A02-O2,A,A02,operativa,potencia,Contrato A02. Centro Vega. Potencia. Plazo para el cambio de potencia: 2 días hábiles.,True
+B06-O1,B,B06,operativa,renovación,Contrato B06. Centro Pinar. Renovación. Preaviso de prórroga: 24 días antes del vencimiento.,True
+B07-O4,B,B07,operativa,mantenimiento,Contrato B07. Centro Norte. Mantenimiento. Tiempo de respuesta ante averías: 16 horas.,True
+A06-O2,A,A06,operativa,potencia,Contrato A06. Centro Pinar. Potencia. Plazo para el cambio de potencia: 6 días hábiles.,True
+D04-E5,D,D04,economica,autoconsumo,Contrato D04. Centro Mina. Autoconsumo. Precio por excedente de energía: 20 céntimos por kWh.,True
+A07-O6,A,A07,operativa,baja,Contrato A07. Centro Norte. Baja. Procedimiento de cancelación: solicitud escrita con 9 días de margen.,True
+A03-O2,A,A03,operativa,potencia,Contrato A03. Centro Sur. Potencia. Plazo para el cambio de potencia: 9 días hábiles.,True
+A08-O6,A,A08,operativa,baja,Contrato A08. Centro Faro. Baja. Procedimiento de cancelación: solicitud escrita con 16 días de margen.,True
+D01-O1,D,D01,operativa,renovación,Contrato D01. Centro Olmo. Renovación. Preaviso de prórroga: 23 días antes del vencimiento.,True
+D04-O3,D,D04,operativa,facturación,Contrato D04. Centro Mina. Facturación. Fecha de emisión de la factura: día 18 de cada mes.,True
+A08-E6,A,A08,economica,baja,Contrato A08. Centro Faro. Baja. Penalización por baja anticipada: 176 euros.,True
+C05-O1,C,C05,operativa,renovación,Contrato C05. Centro Lago. Renovación. Preaviso de prórroga: 22 días antes del vencimiento.,True
+C02-O4,C,C02,operativa,mantenimiento,Contrato C02. Centro Vega. Mantenimiento. Tiempo de respuesta ante averías: 10 horas.,True
+D08-O6,D,D08,operativa,baja,Contrato D08. Centro Faro. Baja. Procedimiento de cancelación: solicitud escrita con 7 días de margen.,True
+D04-O2,D,D04,operativa,potencia,Contrato D04. Centro Mina. Potencia. Plazo para el cambio de potencia: 7 días hábiles.,True
+D01-O4,D,D01,operativa,mantenimiento,Contrato D01. Centro Olmo. Mantenimiento. Tiempo de respuesta ante averías: 8 horas.,True
+A05-E6,A,A05,economica,baja,Contrato A05. Centro Lago. Baja. Penalización por baja anticipada: 209 euros.,True
+A08-O1,A,A08,operativa,renovación,Contrato A08. Centro Faro. Renovación. Preaviso de prórroga: 9 días antes del vencimiento.,True
+D06-O3,D,D06,operativa,facturación,Contrato D06. Centro Pinar. Facturación. Fecha de emisión de la factura: día 8 de cada mes.,True
+PUB-3,*,*,publica,facturación,Guía de facturación. Conceptos de fecha de emisión de la factura y bonificación de la factura. Consulte las condiciones de su contrato.,True
+D-INT-2,D,*,interna,potencia,Protocolo de potencia. Revisar plazo para el cambio de potencia y confirmar coste del ajuste de potencia con el gestor. Unidad D.,True
+D03-O5,D,D03,operativa,autoconsumo,Contrato D03. Centro Sur. Autoconsumo. Trámite de alta de autoconsumo: formulario FV9 y validación técnica.,True
+B02-E5,B,B02,economica,autoconsumo,Contrato B02. Centro Vega. Autoconsumo. Precio por excedente de energía: 20 céntimos por kWh.,True
+C08-E4,C,C08,economica,mantenimiento,Contrato C08. Centro Faro. Mantenimiento. Cuota del servicio de mantenimiento: 12 euros al mes.,True
+A06-E6,A,A06,economica,baja,Contrato A06. Centro Pinar. Baja. Penalización por baja anticipada: 22 euros.,True
+A03-E1,A,A03,economica,renovación,Contrato A03. Centro Sur. Renovación. Descuento de renovación: 22 %.,True
+D02-E5,D,D02,economica,autoconsumo,Contrato D02. Centro Vega. Autoconsumo. Precio por excedente de energía: 6 céntimos por kWh.,True
+B03-O2,B,B03,operativa,potencia,Contrato B03. Centro Sur. Potencia. Plazo para el cambio de potencia: 14 días hábiles.,True
+D-INT-6,D,*,interna,baja,Protocolo de baja. Revisar procedimiento de cancelación y confirmar penalización por baja anticipada con el gestor. Unidad D.,True
+C02-O5,C,C02,operativa,autoconsumo,Contrato C02. Centro Vega. Autoconsumo. Trámite de alta de autoconsumo: formulario FV21 y validación técnica.,True
+A-INT-6,A,*,interna,baja,Protocolo de baja. Revisar procedimiento de cancelación y confirmar penalización por baja anticipada con el gestor. Unidad A.,True
+C01-O2,C,C01,operativa,potencia,Contrato C01. Centro Olmo. Potencia. Plazo para el cambio de potencia: 5 días hábiles.,True
+D03-E5,D,D03,economica,autoconsumo,Contrato D03. Centro Sur. Autoconsumo. Precio por excedente de energía: 13 céntimos por kWh.,True
+C04-O1,C,C04,operativa,renovación,Contrato C04. Centro Mina. Renovación. Preaviso de prórroga: 15 días antes del vencimiento.,True
+D07-E1,D,D07,economica,renovación,Contrato D07. Centro Norte. Renovación. Descuento de renovación: 17 %.,True
+PUB-6,*,*,publica,baja,Guía de baja. Conceptos de procedimiento de cancelación y penalización por baja anticipada. Consulte las condiciones de su contrato.,True
+A06-O6,A,A06,operativa,baja,Contrato A06. Centro Pinar. Baja. Procedimiento de cancelación: solicitud escrita con 2 días de margen.,True
+C06-O6,C,C06,operativa,baja,Contrato C06. Centro Pinar. Baja. Procedimiento de cancelación: solicitud escrita con 12 días de margen.,True
+B03-E2,B,B03,economica,potencia,Contrato B03. Centro Sur. Potencia. Coste del ajuste de potencia: 112 euros.,True
+A06-O1,A,A06,operativa,renovación,Contrato A06. Centro Pinar. Renovación. Preaviso de prórroga: 19 días antes del vencimiento.,True
+C04-E3,C,C04,economica,facturación,Contrato C04. Centro Mina. Facturación. Bonificación de la factura: 13 euros por periodo.,True
+D04-E1,D,D04,economica,renovación,Contrato D04. Centro Mina. Renovación. Descuento de renovación: 20 %.,True
+C04-O6,C,C04,operativa,baja,Contrato C04. Centro Mina. Baja. Procedimiento de cancelación: solicitud escrita con 22 días de margen.,True
+B06-O5,B,B06,operativa,autoconsumo,Contrato B06. Centro Pinar. Autoconsumo. Trámite de alta de autoconsumo: formulario FV20 y validación técnica.,True
+C05-O4,C,C05,operativa,mantenimiento,Contrato C05. Centro Lago. Mantenimiento. Tiempo de respuesta ante averías: 7 horas.,True
+B05-E5,B,B05,economica,autoconsumo,Contrato B05. Centro Lago. Autoconsumo. Precio por excedente de energía: 17 céntimos por kWh.,True
+B08-O3,B,B08,operativa,facturación,Contrato B08. Centro Faro. Facturación. Fecha de emisión de la factura: día 12 de cada mes.,True
+B05-O1,B,B05,operativa,renovación,Contrato B05. Centro Lago. Renovación. Preaviso de prórroga: 17 días antes del vencimiento.,True
+D02-O6,D,D02,operativa,baja,Contrato D02. Centro Vega. Baja. Procedimiento de cancelación: solicitud escrita con 13 días de margen.,True
+A-INT-3,A,*,interna,facturación,Protocolo de facturación. Revisar fecha de emisión de la factura y confirmar bonificación de la factura con el gestor. Unidad A.,True
+C01-O6,C,C01,operativa,baja,Contrato C01. Centro Olmo. Baja. Procedimiento de cancelación: solicitud escrita con 1 días de margen.,True
+D06-E4,D,D06,economica,mantenimiento,Contrato D06. Centro Pinar. Mantenimiento. Cuota del servicio de mantenimiento: 57 euros al mes.,True
+A06-E3,A,A06,economica,facturación,Contrato A06. Centro Pinar. Facturación. Bonificación de la factura: 17 euros por periodo.,True
+C-INT-3,C,*,interna,facturación,Protocolo de facturación. Revisar fecha de emisión de la factura y confirmar bonificación de la factura con el gestor. Unidad C.,True
+C08-E3,C,C08,economica,facturación,Contrato C08. Centro Faro. Facturación. Bonificación de la factura: 17 euros por periodo.,True
+A01-O1,A,A01,operativa,renovación,Contrato A01. Centro Olmo. Renovación. Preaviso de prórroga: 8 días antes del vencimiento.,True
+C06-E4,C,C06,economica,mantenimiento,Contrato C06. Centro Pinar. Mantenimiento. Cuota del servicio de mantenimiento: 42 euros al mes.,True
+C03-E5,C,C03,economica,autoconsumo,Contrato C03. Centro Sur. Autoconsumo. Precio por excedente de energía: 8 céntimos por kWh.,True
+A03-E3,A,A03,economica,facturación,Contrato A03. Centro Sur. Facturación. Bonificación de la factura: 20 euros por periodo.,True
+B07-O1,B,B07,operativa,renovación,Contrato B07. Centro Norte. Renovación. Preaviso de prórroga: 7 días antes del vencimiento.,True
+C03-O5,C,C03,operativa,autoconsumo,Contrato C03. Centro Sur. Autoconsumo. Trámite de alta de autoconsumo: formulario FV4 y validación técnica.,True
+A07-E4,A,A07,economica,mantenimiento,Contrato A07. Centro Norte. Mantenimiento. Cuota del servicio de mantenimiento: 33 euros al mes.,True
+B07-O6,B,B07,operativa,baja,Contrato B07. Centro Norte. Baja. Procedimiento de cancelación: solicitud escrita con 14 días de margen.,True
+PUB-5,*,*,publica,autoconsumo,Guía de autoconsumo. Conceptos de trámite de alta de autoconsumo y precio por excedente de energía. Consulte las condiciones de su contrato.,True
+B03-O1,B,B03,operativa,renovación,Contrato B03. Centro Sur. Renovación. Preaviso de prórroga: 3 días antes del vencimiento.,True
+B02-E2,B,B02,economica,potencia,Contrato B02. Centro Vega. Potencia. Coste del ajuste de potencia: 56 euros.,True
+A02-E2,A,A02,economica,potencia,Contrato A02. Centro Vega. Potencia. Coste del ajuste de potencia: 16 euros.,True
+B08-E2,B,B08,economica,potencia,Contrato B08. Centro Faro. Potencia. Coste del ajuste de potencia: 8 euros.,True
+B07-O5,B,B07,operativa,autoconsumo,Contrato B07. Centro Norte. Autoconsumo. Trámite de alta de autoconsumo: formulario FV3 y validación técnica.,True
+A04-E1,A,A04,economica,renovación,Contrato A04. Centro Mina. Renovación. Descuento de renovación: 5 %.,True
+A06-O3,A,A06,operativa,facturación,Contrato A06. Centro Pinar. Facturación. Fecha de emisión de la factura: día 17 de cada mes.,True
+C07-O4,C,C07,operativa,mantenimiento,Contrato C07. Centro Norte. Mantenimiento. Tiempo de respuesta ante averías: 21 horas.,True
+D02-O1,D,D02,operativa,renovación,Contrato D02. Centro Vega. Renovación. Preaviso de prórroga: 6 días antes del vencimiento.,True
+B01-E6,B,B01,economica,baja,Contrato B01. Centro Olmo. Baja. Penalización por baja anticipada: 220 euros.,True
+B05-O4,B,B05,operativa,mantenimiento,Contrato B05. Centro Lago. Mantenimiento. Tiempo de respuesta ante averías: 2 horas.,True
+B02-O3,B,B02,operativa,facturación,Contrato B02. Centro Vega. Facturación. Fecha de emisión de la factura: día 18 de cada mes.,True
+B03-E3,B,B03,economica,facturación,Contrato B03. Centro Sur. Facturación. Bonificación de la factura: 1 euros por periodo.,True
+D05-O3,D,D05,operativa,facturación,Contrato D05. Centro Lago. Facturación. Fecha de emisión de la factura: día 1 de cada mes.,True
+D08-E2,D,D08,economica,potencia,Contrato D08. Centro Faro. Potencia. Coste del ajuste de potencia: 88 euros.,True
+A06-E2,A,A06,economica,potencia,Contrato A06. Centro Pinar. Potencia. Coste del ajuste de potencia: 48 euros.,True
+B06-E5,B,B06,economica,autoconsumo,Contrato B06. Centro Pinar. Autoconsumo. Precio por excedente de energía: 24 céntimos por kWh.,True
+B04-O3,B,B04,operativa,facturación,Contrato B04. Centro Mina. Facturación. Fecha de emisión de la factura: día 8 de cada mes.,True
+A03-O1,A,A03,operativa,renovación,Contrato A03. Centro Sur. Renovación. Preaviso de prórroga: 22 días antes del vencimiento.,True
+D05-E2,D,D05,economica,potencia,Contrato D05. Centro Lago. Potencia. Coste del ajuste de potencia: 112 euros.,True
+B03-O5,B,B03,operativa,autoconsumo,Contrato B03. Centro Sur. Autoconsumo. Trámite de alta de autoconsumo: formulario FV23 y validación técnica.,True
+A05-E1,A,A05,economica,renovación,Contrato A05. Centro Lago. Renovación. Descuento de renovación: 12 %.,True
+A05-O1,A,A05,operativa,renovación,Contrato A05. Centro Lago. Renovación. Preaviso de prórroga: 12 días antes del vencimiento.,True
+D04-O5,D,D04,operativa,autoconsumo,Contrato D04. Centro Mina. Autoconsumo. Trámite de alta de autoconsumo: formulario FV16 y validación técnica.,True
+A01-E6,A,A01,economica,baja,Contrato A01. Centro Olmo. Baja. Penalización por baja anticipada: 165 euros.,True
+C03-E6,C,C03,economica,baja,Contrato C03. Centro Sur. Baja. Penalización por baja anticipada: 165 euros.,True
+C04-O4,C,C04,operativa,mantenimiento,Contrato C04. Centro Mina. Mantenimiento. Tiempo de respuesta ante averías: 24 horas.,True
+B04-E2,B,B04,economica,potencia,Contrato B04. Centro Mina. Potencia. Coste del ajuste de potencia: 168 euros.,True
+D05-O1,D,D05,operativa,renovación,Contrato D05. Centro Lago. Renovación. Preaviso de prórroga: 3 días antes del vencimiento.,True
+C04-O2,C,C04,operativa,potencia,Contrato C04. Centro Mina. Potencia. Plazo para el cambio de potencia: 2 días hábiles.,True
+B05-E6,B,B05,economica,baja,Contrato B05. Centro Lago. Baja. Penalización por baja anticipada: 264 euros.,True
+B01-E1,B,B01,economica,renovación,Contrato B01. Centro Olmo. Renovación. Descuento de renovación: 13 %.,True
+B01-O3,B,B01,operativa,facturación,Contrato B01. Centro Olmo. Facturación. Fecha de emisión de la factura: día 11 de cada mes.,True
+B08-O5,B,B08,operativa,autoconsumo,Contrato B08. Centro Faro. Autoconsumo. Trámite de alta de autoconsumo: formulario FV10 y validación técnica.,True
+C01-E5,C,C01,economica,autoconsumo,Contrato C01. Centro Olmo. Autoconsumo. Precio por excedente de energía: 18 céntimos por kWh.,True
+A08-O5,A,A08,operativa,autoconsumo,Contrato A08. Centro Faro. Autoconsumo. Trámite de alta de autoconsumo: formulario FV5 y validación técnica.,True
+A04-E6,A,A04,economica,baja,Contrato A04. Centro Mina. Baja. Penalización por baja anticipada: 132 euros.,True
+D05-E3,D,D05,economica,facturación,Contrato D05. Centro Lago. Facturación. Bonificación de la factura: 1 euros por periodo.,True
+D07-E3,D,D07,economica,facturación,Contrato D07. Centro Norte. Facturación. Bonificación de la factura: 15 euros por periodo.,True
+C08-E5,C,C08,economica,autoconsumo,Contrato C08. Centro Faro. Autoconsumo. Precio por excedente de energía: 19 céntimos por kWh.,True
+D03-E3,D,D03,economica,facturación,Contrato D03. Centro Sur. Facturación. Bonificación de la factura: 11 euros por periodo.,True
+B-INT-4,B,*,interna,mantenimiento,Protocolo de mantenimiento. Revisar tiempo de respuesta ante averías y confirmar cuota del servicio de mantenimiento con el gestor. Unidad B.,True
+C08-E6,C,C08,economica,baja,Contrato C08. Centro Faro. Baja. Penalización por baja anticipada: 22 euros.,True
+B-INT-1,B,*,interna,renovación,Protocolo de renovación. Revisar preaviso de prórroga y confirmar descuento de renovación con el gestor. Unidad B.,True
+C06-O1,C,C06,operativa,renovación,Contrato C06. Centro Pinar. Renovación. Preaviso de prórroga: 5 días antes del vencimiento.,True
+A02-O4,A,A02,operativa,mantenimiento,Contrato A02. Centro Vega. Mantenimiento. Tiempo de respuesta ante averías: 24 horas.,True
+B05-O6,B,B05,operativa,baja,Contrato B05. Centro Lago. Baja. Procedimiento de cancelación: solicitud escrita con 24 días de margen.,True
+A05-O6,A,A05,operativa,baja,Contrato A05. Centro Lago. Baja. Procedimiento de cancelación: solicitud escrita con 19 días de margen.,True
+B01-E4,B,B01,economica,mantenimiento,Contrato B01. Centro Olmo. Mantenimiento. Cuota del servicio de mantenimiento: 66 euros al mes.,True
+A01-E5,A,A01,economica,autoconsumo,Contrato A01. Centro Olmo. Autoconsumo. Precio por excedente de energía: 8 céntimos por kWh.,True
+D01-O5,D,D01,operativa,autoconsumo,Contrato D01. Centro Olmo. Autoconsumo. Trámite de alta de autoconsumo: formulario FV19 y validación técnica.,True
+A02-E5,A,A02,economica,autoconsumo,Contrato A02. Centro Vega. Autoconsumo. Precio por excedente de energía: 15 céntimos por kWh.,True
+C05-E2,C,C05,economica,potencia,Contrato C05. Centro Lago. Potencia. Coste del ajuste de potencia: 72 euros.,True
+B04-O6,B,B04,operativa,baja,Contrato B04. Centro Mina. Baja. Procedimiento de cancelación: solicitud escrita con 17 días de margen.,True
+D07-O4,D,D07,operativa,mantenimiento,Contrato D07. Centro Norte. Mantenimiento. Tiempo de respuesta ante averías: 2 horas.,True
+C08-O3,C,C08,operativa,facturación,Contrato C08. Centro Faro. Facturación. Fecha de emisión de la factura: día 17 de cada mes.,True
+D03-E1,D,D03,economica,renovación,Contrato D03. Centro Sur. Renovación. Descuento de renovación: 13 %.,True
+A08-E2,A,A08,economica,potencia,Contrato A08. Centro Faro. Potencia. Coste del ajuste de potencia: 160 euros.,True
+D07-E6,D,D07,economica,baja,Contrato D07. Centro Norte. Baja. Penalización por baja anticipada: 264 euros.,True
+A03-E6,A,A03,economica,baja,Contrato A03. Centro Sur. Baja. Penalización por baja anticipada: 55 euros.,True
+C01-E1,C,C01,economica,renovación,Contrato C01. Centro Olmo. Renovación. Descuento de renovación: 18 %.,True
+C06-E2,C,C06,economica,potencia,Contrato C06. Centro Pinar. Potencia. Coste del ajuste de potencia: 128 euros.,True
+B08-O2,B,B08,operativa,potencia,Contrato B08. Centro Faro. Potencia. Plazo para el cambio de potencia: 1 días hábiles.,True
+A01-O6,A,A01,operativa,baja,Contrato A01. Centro Olmo. Baja. Procedimiento de cancelación: solicitud escrita con 15 días de margen.,True
+C05-E5,C,C05,economica,autoconsumo,Contrato C05. Centro Lago. Autoconsumo. Precio por excedente de energía: 22 céntimos por kWh.,True
+D02-E6,D,D02,economica,baja,Contrato D02. Centro Vega. Baja. Penalización por baja anticipada: 143 euros.,True
+C04-E4,C,C04,economica,mantenimiento,Contrato C04. Centro Mina. Mantenimiento. Cuota del servicio de mantenimiento: 72 euros al mes.,True
+D08-O4,D,D08,operativa,mantenimiento,Contrato D08. Centro Faro. Mantenimiento. Tiempo de respuesta ante averías: 9 horas.,True
+A07-O2,A,A07,operativa,potencia,Contrato A07. Centro Norte. Potencia. Plazo para el cambio de potencia: 13 días hábiles.,True
+A04-E3,A,A04,economica,facturación,Contrato A04. Centro Mina. Facturación. Bonificación de la factura: 3 euros por periodo.,True
+B04-O4,B,B04,operativa,mantenimiento,Contrato B04. Centro Mina. Mantenimiento. Tiempo de respuesta ante averías: 19 horas.,True
+A05-E5,A,A05,economica,autoconsumo,Contrato A05. Centro Lago. Autoconsumo. Precio por excedente de energía: 12 céntimos por kWh.,True
+A04-E5,A,A04,economica,autoconsumo,Contrato A04. Centro Mina. Autoconsumo. Precio por excedente de energía: 5 céntimos por kWh.,True
+B-INT-2,B,*,interna,potencia,Protocolo de potencia. Revisar plazo para el cambio de potencia y confirmar coste del ajuste de potencia con el gestor. Unidad B.,True
+A08-E4,A,A08,economica,mantenimiento,Contrato A08. Centro Faro. Mantenimiento. Cuota del servicio de mantenimiento: 54 euros al mes.,True
+C06-O4,C,C06,operativa,mantenimiento,Contrato C06. Centro Pinar. Mantenimiento. Tiempo de respuesta ante averías: 14 horas.,True
+C01-E6,C,C01,economica,baja,Contrato C01. Centro Olmo. Baja. Penalización por baja anticipada: 11 euros.,True
+C07-E2,C,C07,economica,potencia,Contrato C07. Centro Norte. Potencia. Coste del ajuste de potencia: 184 euros.,True
+D06-O1,D,D06,operativa,renovación,Contrato D06. Centro Pinar. Renovación. Preaviso de prórroga: 10 días antes del vencimiento.,True
+D05-O4,D,D05,operativa,mantenimiento,Contrato D05. Centro Lago. Mantenimiento. Tiempo de respuesta ante averías: 12 horas.,True
+D02-O2,D,D02,operativa,potencia,Contrato D02. Centro Vega. Potencia. Plazo para el cambio de potencia: 17 días hábiles.,True
+C07-E1,C,C07,economica,renovación,Contrato C07. Centro Norte. Renovación. Descuento de renovación: 12 %.,True
+C02-O1,C,C02,operativa,renovación,Contrato C02. Centro Vega. Renovación. Preaviso de prórroga: 1 días antes del vencimiento.,True
+D06-E1,D,D06,economica,renovación,Contrato D06. Centro Pinar. Renovación. Descuento de renovación: 10 %.,True
+D03-O2,D,D03,operativa,potencia,Contrato D03. Centro Sur. Potencia. Plazo para el cambio de potencia: 24 días hábiles.,True
+C06-E5,C,C06,economica,autoconsumo,Contrato C06. Centro Pinar. Autoconsumo. Precio por excedente de energía: 5 céntimos por kWh.,True
+B02-O6,B,B02,operativa,baja,Contrato B02. Centro Vega. Baja. Procedimiento de cancelación: solicitud escrita con 3 días de margen.,True
+C07-O3,C,C07,operativa,facturación,Contrato C07. Centro Norte. Facturación. Fecha de emisión de la factura: día 10 de cada mes.,True
+D02-E4,D,D02,economica,mantenimiento,Contrato D02. Centro Vega. Mantenimiento. Cuota del servicio de mantenimiento: 45 euros al mes.,True
+D04-E6,D,D04,economica,baja,Contrato D04. Centro Mina. Baja. Penalización por baja anticipada: 33 euros.,True
+A05-O3,A,A05,operativa,facturación,Contrato A05. Centro Lago. Facturación. Fecha de emisión de la factura: día 10 de cada mes.,True
+A03-O6,A,A03,operativa,baja,Contrato A03. Centro Sur. Baja. Procedimiento de cancelación: solicitud escrita con 5 días de margen.,True
+B-INT-5,B,*,interna,autoconsumo,Protocolo de autoconsumo. Revisar trámite de alta de autoconsumo y confirmar precio por excedente de energía con el gestor. Unidad B.,True
+D-INT-1,D,*,interna,renovación,Protocolo de renovación. Revisar preaviso de prórroga y confirmar descuento de renovación con el gestor. Unidad D.,True
+A-INT-4,A,*,interna,mantenimiento,Protocolo de mantenimiento. Revisar tiempo de respuesta ante averías y confirmar cuota del servicio de mantenimiento con el gestor. Unidad A.,True
+C01-O5,C,C01,operativa,autoconsumo,Contrato C01. Centro Olmo. Autoconsumo. Trámite de alta de autoconsumo: formulario FV14 y validación técnica.,True
+D04-O1,D,D04,operativa,renovación,Contrato D04. Centro Mina. Renovación. Preaviso de prórroga: 20 días antes del vencimiento.,True
+A07-E2,A,A07,economica,potencia,Contrato A07. Centro Norte. Potencia. Coste del ajuste de potencia: 104 euros.,True
+D06-O2,D,D06,operativa,potencia,Contrato D06. Centro Pinar. Potencia. Plazo para el cambio de potencia: 21 días hábiles.,True
+B02-O4,B,B02,operativa,mantenimiento,Contrato B02. Centro Vega. Mantenimiento. Tiempo de respuesta ante averías: 5 horas.,True
+A05-O2,A,A05,operativa,potencia,Contrato A05. Centro Lago. Potencia. Plazo para el cambio de potencia: 23 días hábiles.,True
+D01-O3,D,D01,operativa,facturación,Contrato D01. Centro Olmo. Facturación. Fecha de emisión de la factura: día 21 de cada mes.,True
+C05-E4,C,C05,economica,mantenimiento,Contrato C05. Centro Lago. Mantenimiento. Cuota del servicio de mantenimiento: 21 euros al mes.,True
+C01-E3,C,C01,economica,facturación,Contrato C01. Centro Olmo. Facturación. Bonificación de la factura: 16 euros por periodo.,True
+B06-E3,B,B06,economica,facturación,Contrato B06. Centro Pinar. Facturación. Bonificación de la factura: 22 euros por periodo.,True
+B04-E5,B,B04,economica,autoconsumo,Contrato B04. Centro Mina. Autoconsumo. Precio por excedente de energía: 10 céntimos por kWh.,True
+B06-E2,B,B06,economica,potencia,Contrato B06. Centro Pinar. Potencia. Coste del ajuste de potencia: 88 euros.,True
+D06-E2,D,D06,economica,potencia,Contrato D06. Centro Pinar. Potencia. Coste del ajuste de potencia: 168 euros.,True
+B07-O2,B,B07,operativa,potencia,Contrato B07. Centro Norte. Potencia. Plazo para el cambio de potencia: 18 días hábiles.,True
+PUB-2,*,*,publica,potencia,Guía de potencia. Conceptos de plazo para el cambio de potencia y coste del ajuste de potencia. Consulte las condiciones de su contrato.,True
+C04-O3,C,C04,operativa,facturación,Contrato C04. Centro Mina. Facturación. Fecha de emisión de la factura: día 13 de cada mes.,True
+B04-O2,B,B04,operativa,potencia,Contrato B04. Centro Mina. Potencia. Plazo para el cambio de potencia: 21 días hábiles.,True
+A06-O4,A,A06,operativa,mantenimiento,Contrato A06. Centro Pinar. Mantenimiento. Tiempo de respuesta ante averías: 4 horas.,True
+A01-E3,A,A01,economica,facturación,Contrato A01. Centro Olmo. Facturación. Bonificación de la factura: 6 euros por periodo.,True
+C03-O3,C,C03,operativa,facturación,Contrato C03. Centro Sur. Facturación. Fecha de emisión de la factura: día 6 de cada mes.,True
+C03-O6,C,C03,operativa,baja,Contrato C03. Centro Sur. Baja. Procedimiento de cancelación: solicitud escrita con 15 días de margen.,True
+D03-O6,D,D03,operativa,baja,Contrato D03. Centro Sur. Baja. Procedimiento de cancelación: solicitud escrita con 20 días de margen.,True
+D07-E4,D,D07,economica,mantenimiento,Contrato D07. Centro Norte. Mantenimiento. Cuota del servicio de mantenimiento: 6 euros al mes.,True
+A01-E1,A,A01,economica,renovación,Contrato A01. Centro Olmo. Renovación. Descuento de renovación: 8 %.,True
+A03-O5,A,A03,operativa,autoconsumo,Contrato A03. Centro Sur. Autoconsumo. Trámite de alta de autoconsumo: formulario FV18 y validación técnica.,True
+B01-O1,B,B01,operativa,renovación,Contrato B01. Centro Olmo. Renovación. Preaviso de prórroga: 13 días antes del vencimiento.,True
+C07-E5,C,C07,economica,autoconsumo,Contrato C07. Centro Norte. Autoconsumo. Precio por excedente de energía: 12 céntimos por kWh.,True
+C04-E6,C,C04,economica,baja,Contrato C04. Centro Mina. Baja. Penalización por baja anticipada: 242 euros.,True
+D01-O6,D,D01,operativa,baja,Contrato D01. Centro Olmo. Baja. Procedimiento de cancelación: solicitud escrita con 6 días de margen.,True
+D05-E4,D,D05,economica,mantenimiento,Contrato D05. Centro Lago. Mantenimiento. Cuota del servicio de mantenimiento: 36 euros al mes.,True
+D04-O4,D,D04,operativa,mantenimiento,Contrato D04. Centro Mina. Mantenimiento. Tiempo de respuesta ante averías: 5 horas.,True
+C04-E2,C,C04,economica,potencia,Contrato C04. Centro Mina. Potencia. Coste del ajuste de potencia: 16 euros.,True
+A08-O2,A,A08,operativa,potencia,Contrato A08. Centro Faro. Potencia. Plazo para el cambio de potencia: 20 días hábiles.,True
+B08-O1,B,B08,operativa,renovación,Contrato B08. Centro Faro. Renovación. Preaviso de prórroga: 14 días antes del vencimiento.,True
+A08-E1,A,A08,economica,renovación,Contrato A08. Centro Faro. Renovación. Descuento de renovación: 9 %.,True
+A06-E1,A,A06,economica,renovación,Contrato A06. Centro Pinar. Renovación. Descuento de renovación: 19 %.,True
+D01-E3,D,D01,economica,facturación,Contrato D01. Centro Olmo. Facturación. Bonificación de la factura: 21 euros por periodo.,True
+C04-E1,C,C04,economica,renovación,Contrato C04. Centro Mina. Renovación. Descuento de renovación: 15 %.,True
+A02-E4,A,A02,economica,mantenimiento,Contrato A02. Centro Vega. Mantenimiento. Cuota del servicio de mantenimiento: 72 euros al mes.,True
+B07-E2,B,B07,economica,potencia,Contrato B07. Centro Norte. Potencia. Coste del ajuste de potencia: 144 euros.,True
+A04-O6,A,A04,operativa,baja,Contrato A04. Centro Mina. Baja. Procedimiento de cancelación: solicitud escrita con 12 días de margen.,True
+A02-E3,A,A02,economica,facturación,Contrato A02. Centro Vega. Facturación. Bonificación de la factura: 13 euros por periodo.,True
+B07-E4,B,B07,economica,mantenimiento,Contrato B07. Centro Norte. Mantenimiento. Cuota del servicio de mantenimiento: 48 euros al mes.,True
+A07-O4,A,A07,operativa,mantenimiento,Contrato A07. Centro Norte. Mantenimiento. Tiempo de respuesta ante averías: 11 horas.,True
+C02-O2,C,C02,operativa,potencia,Contrato C02. Centro Vega. Potencia. Plazo para el cambio de potencia: 12 días hábiles.,True
+A07-E6,A,A07,economica,baja,Contrato A07. Centro Norte. Baja. Penalización por baja anticipada: 99 euros.,True
+A02-O6,A,A02,operativa,baja,Contrato A02. Centro Vega. Baja. Procedimiento de cancelación: solicitud escrita con 22 días de margen.,True
+B04-E4,B,B04,economica,mantenimiento,Contrato B04. Centro Mina. Mantenimiento. Cuota del servicio de mantenimiento: 57 euros al mes.,True
+B08-E3,B,B08,economica,facturación,Contrato B08. Centro Faro. Facturación. Bonificación de la factura: 12 euros por periodo.,True
+B06-E6,B,B06,economica,baja,Contrato B06. Centro Pinar. Baja. Penalización por baja anticipada: 77 euros.,True
+C02-E2,C,C02,economica,potencia,Contrato C02. Centro Vega. Potencia. Coste del ajuste de potencia: 96 euros.,True
+D08-E5,D,D08,economica,autoconsumo,Contrato D08. Centro Faro. Autoconsumo. Precio por excedente de energía: 24 céntimos por kWh.,True
+B08-O4,B,B08,operativa,mantenimiento,Contrato B08. Centro Faro. Mantenimiento. Tiempo de respuesta ante averías: 23 horas.,True
+C04-O5,C,C04,operativa,autoconsumo,Contrato C04. Centro Mina. Autoconsumo. Trámite de alta de autoconsumo: formulario FV11 y validación técnica.,True
+A04-E2,A,A04,economica,potencia,Contrato A04. Centro Mina. Potencia. Coste del ajuste de potencia: 128 euros.,True
+D02-O4,D,D02,operativa,mantenimiento,Contrato D02. Centro Vega. Mantenimiento. Tiempo de respuesta ante averías: 15 horas.,True
+C08-E1,C,C08,economica,renovación,Contrato C08. Centro Faro. Renovación. Descuento de renovación: 19 %.,True
+C06-O2,C,C06,operativa,potencia,Contrato C06. Centro Pinar. Potencia. Plazo para el cambio de potencia: 16 días hábiles.,True
+B07-E5,B,B07,economica,autoconsumo,Contrato B07. Centro Norte. Autoconsumo. Precio por excedente de energía: 7 céntimos por kWh.,True
+C08-O4,C,C08,operativa,mantenimiento,Contrato C08. Centro Faro. Mantenimiento. Tiempo de respuesta ante averías: 4 horas.,True
+C06-E1,C,C06,economica,renovación,Contrato C06. Centro Pinar. Renovación. Descuento de renovación: 5 %.,True
+D01-E5,D,D01,economica,autoconsumo,Contrato D01. Centro Olmo. Autoconsumo. Precio por excedente de energía: 23 céntimos por kWh.,True
+A01-O2,A,A01,operativa,potencia,Contrato A01. Centro Olmo. Potencia. Plazo para el cambio de potencia: 19 días hábiles.,True
+B07-E6,B,B07,economica,baja,Contrato B07. Centro Norte. Baja. Penalización por baja anticipada: 154 euros.,True
+D05-E1,D,D05,economica,renovación,Contrato D05. Centro Lago. Renovación. Descuento de renovación: 3 %.,True
+A07-E3,A,A07,economica,facturación,Contrato A07. Centro Norte. Facturación. Bonificación de la factura: 24 euros por periodo.,True
+C08-O5,C,C08,operativa,autoconsumo,Contrato C08. Centro Faro. Autoconsumo. Trámite de alta de autoconsumo: formulario FV15 y validación técnica.,True
+C07-E3,C,C07,economica,facturación,Contrato C07. Centro Norte. Facturación. Bonificación de la factura: 10 euros por periodo.,True
+D03-O3,D,D03,operativa,facturación,Contrato D03. Centro Sur. Facturación. Fecha de emisión de la factura: día 11 de cada mes.,True
+C-INT-4,C,*,interna,mantenimiento,Protocolo de mantenimiento. Revisar tiempo de respuesta ante averías y confirmar cuota del servicio de mantenimiento con el gestor. Unidad C.,True
+D05-E6,D,D05,economica,baja,Contrato D05. Centro Lago. Baja. Penalización por baja anticipada: 110 euros.,True
+C06-E3,C,C06,economica,facturación,Contrato C06. Centro Pinar. Facturación. Bonificación de la factura: 3 euros por periodo.,True
+D05-O5,D,D05,operativa,autoconsumo,Contrato D05. Centro Lago. Autoconsumo. Trámite de alta de autoconsumo: formulario FV23 y validación técnica.,True
+A04-O5,A,A04,operativa,autoconsumo,Contrato A04. Centro Mina. Autoconsumo. Trámite de alta de autoconsumo: formulario FV1 y validación técnica.,True
+D02-O5,D,D02,operativa,autoconsumo,Contrato D02. Centro Vega. Autoconsumo. Trámite de alta de autoconsumo: formulario FV2 y validación técnica.,True
+D01-O2,D,D01,operativa,potencia,Contrato D01. Centro Olmo. Potencia. Plazo para el cambio de potencia: 10 días hábiles.,True
+A02-O3,A,A02,operativa,facturación,Contrato A02. Centro Vega. Facturación. Fecha de emisión de la factura: día 13 de cada mes.,True
+B02-E4,B,B02,economica,mantenimiento,Contrato B02. Centro Vega. Mantenimiento. Cuota del servicio de mantenimiento: 15 euros al mes.,True
+A07-O5,A,A07,operativa,autoconsumo,Contrato A07. Centro Norte. Autoconsumo. Trámite de alta de autoconsumo: formulario FV22 y validación técnica.,True
+A03-E5,A,A03,economica,autoconsumo,Contrato A03. Centro Sur. Autoconsumo. Precio por excedente de energía: 22 céntimos por kWh.,True
+C07-O1,C,C07,operativa,renovación,Contrato C07. Centro Norte. Renovación. Preaviso de prórroga: 12 días antes del vencimiento.,True
+C05-O3,C,C05,operativa,facturación,Contrato C05. Centro Lago. Facturación. Fecha de emisión de la factura: día 20 de cada mes.,True
+A04-O1,A,A04,operativa,renovación,Contrato A04. Centro Mina. Renovación. Preaviso de prórroga: 5 días antes del vencimiento.,True
+A07-O1,A,A07,operativa,renovación,Contrato A07. Centro Norte. Renovación. Preaviso de prórroga: 2 días antes del vencimiento.,True
+C06-O5,C,C06,operativa,autoconsumo,Contrato C06. Centro Pinar. Autoconsumo. Trámite de alta de autoconsumo: formulario FV1 y validación técnica.,True
+C05-E6,C,C05,economica,baja,Contrato C05. Centro Lago. Baja. Penalización por baja anticipada: 55 euros.,True
+A05-O5,A,A05,operativa,autoconsumo,Contrato A05. Centro Lago. Autoconsumo. Trámite de alta de autoconsumo: formulario FV8 y validación técnica.,True
+C05-O6,C,C05,operativa,baja,Contrato C05. Centro Lago. Baja. Procedimiento de cancelación: solicitud escrita con 5 días de margen.,True
+D08-E6,D,D08,economica,baja,Contrato D08. Centro Faro. Baja. Penalización por baja anticipada: 77 euros.,True
+B04-E6,B,B04,economica,baja,Contrato B04. Centro Mina. Baja. Penalización por baja anticipada: 187 euros.,True
+C05-E1,C,C05,economica,renovación,Contrato C05. Centro Lago. Renovación. Descuento de renovación: 22 %.,True
+B01-E3,B,B01,economica,facturación,Contrato B01. Centro Olmo. Facturación. Bonificación de la factura: 11 euros por periodo.,True
+B07-E1,B,B07,economica,renovación,Contrato B07. Centro Norte. Renovación. Descuento de renovación: 7 %.,True
+B03-O3,B,B03,operativa,facturación,Contrato B03. Centro Sur. Facturación. Fecha de emisión de la factura: día 1 de cada mes.,True
+D04-E2,D,D04,economica,potencia,Contrato D04. Centro Mina. Potencia. Coste del ajuste de potencia: 56 euros.,True
+B05-E1,B,B05,economica,renovación,Contrato B05. Centro Lago. Renovación. Descuento de renovación: 17 %.,True
+B03-E6,B,B03,economica,baja,Contrato B03. Centro Sur. Baja. Penalización por baja anticipada: 110 euros.,True
+B03-E1,B,B03,economica,renovación,Contrato B03. Centro Sur. Renovación. Descuento de renovación: 3 %.,True
+D08-O1,D,D08,operativa,renovación,Contrato D08. Centro Faro. Renovación. Preaviso de prórroga: 24 días antes del vencimiento.,True
+A01-O3,A,A01,operativa,facturación,Contrato A01. Centro Olmo. Facturación. Fecha de emisión de la factura: día 6 de cada mes.,True
+A07-E1,A,A07,economica,renovación,Contrato A07. Centro Norte. Renovación. Descuento de renovación: 2 %.,True
+PUB-4,*,*,publica,mantenimiento,Guía de mantenimiento. Conceptos de tiempo de respuesta ante averías y cuota del servicio de mantenimiento. Consulte las condiciones de su contrato.,True
+A-INT-1,A,*,interna,renovación,Protocolo de renovación. Revisar preaviso de prórroga y confirmar descuento de renovación con el gestor. Unidad A.,True
+C02-E5,C,C02,economica,autoconsumo,Contrato C02. Centro Vega. Autoconsumo. Precio por excedente de energía: 25 céntimos por kWh.,True
+B05-E4,B,B05,economica,mantenimiento,Contrato B05. Centro Lago. Mantenimiento. Cuota del servicio de mantenimiento: 6 euros al mes.,True
+B02-O5,B,B02,operativa,autoconsumo,Contrato B02. Centro Vega. Autoconsumo. Trámite de alta de autoconsumo: formulario FV16 y validación técnica.,True
+B06-O4,B,B06,operativa,mantenimiento,Contrato B06. Centro Pinar. Mantenimiento. Tiempo de respuesta ante averías: 9 horas.,True
+D02-E2,D,D02,economica,potencia,Contrato D02. Centro Vega. Potencia. Coste del ajuste de potencia: 136 euros.,True
+D07-O5,D,D07,operativa,autoconsumo,Contrato D07. Centro Norte. Autoconsumo. Trámite de alta de autoconsumo: formulario FV13 y validación técnica.,True
+D05-O2,D,D05,operativa,potencia,Contrato D05. Centro Lago. Potencia. Plazo para el cambio de potencia: 14 días hábiles.,True
+C06-E6,C,C06,economica,baja,Contrato C06. Centro Pinar. Baja. Penalización por baja anticipada: 132 euros.,True
+B01-O5,B,B01,operativa,autoconsumo,Contrato B01. Centro Olmo. Autoconsumo. Trámite de alta de autoconsumo: formulario FV9 y validación técnica.,True
+C07-O2,C,C07,operativa,potencia,Contrato C07. Centro Norte. Potencia. Plazo para el cambio de potencia: 23 días hábiles.,True
+D02-E1,D,D02,economica,renovación,Contrato D02. Centro Vega. Renovación. Descuento de renovación: 6 %.,True
+B01-O2,B,B01,operativa,potencia,Contrato B01. Centro Olmo. Potencia. Plazo para el cambio de potencia: 24 días hábiles.,True
+B08-E5,B,B08,economica,autoconsumo,Contrato B08. Centro Faro. Autoconsumo. Precio por excedente de energía: 14 céntimos por kWh.,True

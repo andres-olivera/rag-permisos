@@ -2,15 +2,19 @@
 
 Un gestor busca el precio de ampliar la potencia eléctrica. Tiene permiso para consultar la cláusula de **152 €**, pero el único documento que sobrevive al filtro habla de un plazo de **19 días hábiles**. En este experimento estudio por qué ocurre y cómo cambia el resultado al modificar el orden de búsqueda y autorización.
 
+[![Abrir la demo interactiva](docs/abrir-demo.svg)](https://andres-olivera.github.io/rag-permisos/visor.html)
+
 ![Porcentaje de búsquedas autorizadas que recuperan la cláusula correcta. Con filtro posterior se alcanza el 84,17 % y con filtro previo el 98,89 %.](docs/resultado.svg)
 
 ## Explorar el caso en un minuto
 
-Descarga y extrae el proyecto. Abre [visor.html](visor.html) localmente en un navegador con JavaScript. Lleva los datos incorporados y funciona sin conexión.
+El [visor en línea](https://andres-olivera.github.io/rag-permisos/visor.html) se abre en el caso 27. Compara la columna «Objetivo» antes y después de cambiar el límite de candidatos.
 
 - **Caso 27.** La cláusula de precio ocupa el puesto 8 en el conjunto global y el 2 entre las referencias autorizadas. Sube el límite de 5 a 10 para ver cuándo la recupera también el filtro posterior.
 - **Casos 1 y 2.** Cambia de soporte a gestor sin modificar la pregunta. Fíjate en el permiso sobre el descuento.
 - **Caso 104.** La cláusula está autorizada, pero queda en el puesto 11. El filtro por sí solo deja sin resolver este caso.
+
+**Para usar el visor sin conexión**, descarga y descomprime el proyecto. Abre `visor.html` en un navegador con JavaScript. El archivo incluye todos los datos.
 
 ## Reproducir el experimento
 

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="46" viewBox="0 0 246 46" role="img" aria-labelledby="titulo">
+  <title id="titulo">Abrir la demo interactiva</title>
+  <rect x=".5" y=".5" width="245" height="45" rx="9" fill="#68EAD4" stroke="#031725" stroke-opacity=".22"/>
+  <text x="109" y="29" text-anchor="middle" textLength="184" lengthAdjust="spacingAndGlyphs" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#031725">Abrir la demo interactiva</text>
+  <path d="M215 29 227 17 M216 17h11v11" fill="none" stroke="#031725" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
